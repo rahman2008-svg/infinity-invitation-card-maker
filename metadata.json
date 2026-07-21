@@ -1,0 +1,6 @@
+{
+  "name": "Infinity Invitation Card Maker",
+  "description": "Create beautiful digital invitation cards for birthdays, weddings, Eid, baby showers, and other events in minutes with premium templates, custom editor, guest list manager, and direct sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
